@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { HashRouter, Routes, Route } from "react-router-dom";
 import Home from "./Pages/Home";
 import FlightResults from "./Pages/FlightResults";
 import PassengerDetails from "./Pages/PassengerDetails";
@@ -8,7 +8,7 @@ import "./index.css";
 
 function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/flights" element={<FlightResults />} />
@@ -16,7 +16,7 @@ function App() {
         <Route path="/booking-summary" element={<BookingSummary />} />
         <Route path="/booking-confirmation" element={<BookingConfirmation />} />
       </Routes>
-    </BrowserRouter>
+    </HashRouter>
   );
 }
 
