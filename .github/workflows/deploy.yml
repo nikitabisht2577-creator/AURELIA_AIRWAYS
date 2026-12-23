@@ -28,20 +28,18 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: airline-booking-page/package-lock.json
+          cache-dependency-path: package-lock.json
 
       - name: Install dependencies
-        working-directory: airline-booking-page
         run: npm ci
 
       - name: Build project
-        working-directory: airline-booking-page
         run: npm run build
 
       - name: Upload build
         uses: actions/upload-pages-artifact@v3
         with:
-          path: airline-booking-page/dist
+          path: dist
 
   deploy:
     environment:
